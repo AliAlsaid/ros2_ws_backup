@@ -1,0 +1,13 @@
+build/
+install/
+log/
+**/build/
+**/install/
+**/log/
+src/bridge_node/
+__pycache__/
+*.pyc
+*.egg-info/
+.vscode/
+*.swp
+.DS_Store
